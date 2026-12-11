@@ -16,16 +16,13 @@ Sou Alexandre R. Tavares. Desenvolvo software para pesquisa em **Ciência da Com
 ![React](https://img.shields.io/badge/React-243E4A?style=for-the-badge&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-202828?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-742C49?style=for-the-badge&logo=angular&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-384944?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 **Backend & data**
 
 ![Python](https://img.shields.io/badge/Python-214E52?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-174B3B?style=for-the-badge&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-285248?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-315464?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-416983?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-285874?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-175342?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **IA**
@@ -39,6 +36,8 @@ Sou Alexandre R. Tavares. Desenvolvo software para pesquisa em **Ciência da Com
 ![pytest-django](https://img.shields.io/badge/pytest--django-235547?style=for-the-badge&logo=pytest&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-833952?style=for-the-badge&logo=jest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-306749?style=for-the-badge)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-322952?style=for-the-badge&logo=ruff&logoColor=D7FF64)
 
 **GIS**
 
@@ -49,6 +48,7 @@ Sou Alexandre R. Tavares. Desenvolvo software para pesquisa em **Ciência da Com
 ![GEOS](https://img.shields.io/badge/GEOS-31584C?style=for-the-badge)
 ![PROJ](https://img.shields.io/badge/PROJ-34516B?style=for-the-badge)
 ![MapLibre](https://img.shields.io/badge/MapLibre-28566B?style=for-the-badge&logo=maplibre&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-396B35?style=for-the-badge&logo=leaflet&logoColor=white)
 
 ## Estatísticas e linguagens
 
