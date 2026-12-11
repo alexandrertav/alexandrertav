@@ -2,6 +2,8 @@
 
 <a href="https://www.linkedin.com/in/alexandrertavares"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre R. Tavares"></a>
 
+**Full-stack developer | Python, Django, React, Node.js e Next.js**
+
 Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científica.
 
 `🗺️ Geoprocessamento` · `📊 Ciência de dados` · `🤖 Automação e IA`
