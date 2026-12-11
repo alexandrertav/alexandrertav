@@ -44,9 +44,6 @@ Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científ
 ![GeoDjango](https://img.shields.io/badge/GeoDjango-30624E?style=for-the-badge&logo=django&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-2B5465?style=for-the-badge&logo=postgresql&logoColor=white)
 ![QGIS](https://img.shields.io/badge/QGIS-48652D?style=for-the-badge&logo=qgis&logoColor=white)
-![GDAL/OGR](https://img.shields.io/static/v1?label=&message=GDAL%2FOGR&color=365A37&style=for-the-badge)
-![GEOS](https://img.shields.io/badge/GEOS-31584C?style=for-the-badge)
-![PROJ](https://img.shields.io/badge/PROJ-34516B?style=for-the-badge)
 ![MapLibre](https://img.shields.io/badge/MapLibre-28566B?style=for-the-badge&logo=maplibre&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-396B35?style=for-the-badge&logo=leaflet&logoColor=white)
 
