@@ -100,26 +100,38 @@ def card(title, subtitle, elements):
         '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">',
         f'<title>{escape(title)}</title><desc>{escape(subtitle)}</desc>',
         '<defs>'
-        '<linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox">'
-        '<stop stop-color="#fbffff"/><stop offset=".55" stop-color="#e5f8ff"/>'
-        '<stop offset="1" stop-color="#c2e9ee"/></linearGradient>'
+        '<linearGradient id="glass" x2=".8" y2="1">'
+        '<stop stop-color="#d1eff9" stop-opacity=".94"/><stop offset=".38" stop-color="#f3fdff" stop-opacity=".95"/>'
+        '<stop offset=".7" stop-color="#a5dfe9" stop-opacity=".94"/><stop offset="1" stop-color="#a2e1ce" stop-opacity=".92"/></linearGradient>'
+        '<linearGradient id="rim" x2=".45" y2="1"><stop stop-color="#f9ffff"/><stop offset=".36" stop-color="#7dc5db"/>'
+        '<stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#378b9b"/></linearGradient>'
+        '<linearGradient id="reflection" x2=".15" y2="1"><stop stop-color="#fff" stop-opacity=".72"/>'
+        '<stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>'
         '<linearGradient id="chrome" x2="0" y2="1" gradientUnits="objectBoundingBox">'
-        '<stop stop-color="#83d7ef"/><stop offset=".48" stop-color="#2585a8"/>'
-        '<stop offset=".50" stop-color="#096488"/><stop offset="1" stop-color="#197c9c"/></linearGradient>'
+        '<stop stop-color="#399cba"/><stop offset=".55" stop-color="#065a81"/>'
+        '<stop offset=".78" stop-color="#064b71"/><stop offset="1" stop-color="#2d9bb4"/></linearGradient>'
         '<linearGradient id="gleam" x1="0%" y1="10%" x2="100%" y2="0%">'
         '<stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".32"/>'
         '<stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>'
         '<clipPath id="header"><rect x="5" y="5" width="410" height="37" rx="8"/></clipPath>'
+        '<clipPath id="pane"><rect x="4" y="4" width="412" height="196" rx="11"/></clipPath>'
         '</defs>'
         '<style>text{font-family:Segoe UI,Tahoma,Arial,sans-serif;fill:#123e50;font-size:14px}'
         '.title{font-size:20px;font-weight:700;fill:#fff}.small{font-size:12px;fill:#28586a}'
         '.value{font-weight:700}.total{font-size:25px;font-weight:700}'
         '.gleam,.bar-cover{display:none}'
         f'{MOTION_STYLE}</style>',
-        '<rect x="1" y="1" width="418" height="202" rx="13" fill="url(#glass)" stroke="#5199ad" stroke-width="2"/>',
-        '<rect x="4" y="4" width="412" height="196" rx="10" fill="none" stroke="#fff"/>',
+        '<rect x="1" y="1" width="418" height="202" rx="14" fill="url(#glass)" stroke="#4b8d9f"/>',
+        '<g clip-path="url(#pane)">'
+        '<path d="M-10 43H340L134 204H-10z" fill="url(#reflection)" opacity=".55"/>'
+        '<path d="M80 203Q250 199 335 144T430 91V204z" fill="#40b8b1" opacity=".13"/>'
+        '<path d="M80 203Q250 199 335 144T430 91" fill="none" stroke="#fff" opacity=".53"/>'
+        '</g>',
+        '<rect x="2.5" y="2.5" width="415" height="199" rx="12" fill="none" stroke="url(#rim)" stroke-width="3"/>',
+        '<rect x="4.5" y="4.5" width="411" height="195" rx="10" fill="none" stroke="#fff" stroke-opacity=".8"/>',
         '<rect x="5" y="5" width="410" height="37" rx="8" fill="url(#chrome)"/>',
-        '<g clip-path="url(#header)"><path class="gleam" d="M-110 42l20-37h85l-20 37z" fill="url(#gleam)"/></g>',
+        '<g clip-path="url(#header)"><path d="M5 5h410v7Q285 16 205 22T5 25z" fill="url(#reflection)"/>'
+        '<path class="gleam" d="M-110 42l20-37h85l-20 37z" fill="url(#gleam)"/></g>',
         '<path d="M15 7h390" fill="none" stroke="#fff" opacity=".75"/>',
         f'<text x="22" y="32" class="title">{escape(title)}</text>',
         f'<text x="22" y="62" class="small">{escape(subtitle)}</text>',
@@ -147,10 +159,15 @@ def stats_card(repos, commits, pulls, issues):
     circumference = 35 * tau
     private_arc = circumference * repos["private"] / total
     elements.extend([
-        '<circle cx="331" cy="109" r="39" fill="#e9faff" stroke="#82bcc9"/>',
+        '<defs><radialGradient id="lens" cx=".38" cy=".25" r=".82">'
+        '<stop stop-color="#fff"/><stop offset=".56" stop-color="#cdf0ee"/>'
+        '<stop offset=".86" stop-color="#85c8d3"/><stop offset="1" stop-color="#3f93a9"/></radialGradient></defs>',
+        '<circle cx="331" cy="111" r="40" fill="#186e7d" opacity=".2"/>',
+        '<circle cx="331" cy="109" r="39" fill="url(#lens)" stroke="url(#rim)" stroke-width="2"/>',
         '<circle cx="331" cy="109" r="35" fill="none" stroke="#2586bd" stroke-width="6"/>',
         f'<circle cx="331" cy="109" r="35" fill="none" stroke="#629e22" stroke-width="6" stroke-dasharray="{private_arc:.4f} {circumference:.4f}" transform="rotate(-90 331 109)"/>',
-        '<ellipse cx="331" cy="94" rx="24" ry="9" fill="#fff" opacity=".72"/>',
+        '<ellipse cx="331" cy="91" rx="25" ry="12" fill="url(#reflection)"/>',
+        '<path d="M311 130q18 14 37 0" stroke="#efffff" stroke-width="2" opacity=".66" fill="none"/>',
         f'<text x="331" y="111" text-anchor="middle" class="total">{total}</text>',
         '<text x="331" y="127" text-anchor="middle" class="small">repos</text>',
         f'<circle cx="296" cy="162" r="4" fill="#629e22"/><text x="307" y="166" class="small">{repos["private"]} privados</text>',
@@ -169,7 +186,8 @@ def languages_card(sizes, colors):
         return card("Linguagens mais usadas", "Repositórios próprios, exceto forks", [
             '<text x="22" y="106">Nenhum byte de linguagem identificado.</text>'
         ])
-    elements = ['<defs><clipPath id="bar"><rect x="22" y="74" width="376" height="13" rx="6.5"/></clipPath></defs>']
+    elements = ['<defs><clipPath id="bar"><rect x="22" y="74" width="376" height="13" rx="6.5"/></clipPath></defs>',
+                '<rect x="21" y="73" width="378" height="15" rx="7.5" fill="#587e91" stroke="url(#rim)" stroke-width="2"/>']
     offset = 22
     for index, (name, size) in enumerate(visible):
         share = size / total
@@ -186,7 +204,8 @@ def languages_card(sizes, colors):
             f'<text x="{x + 178}" y="{y}" class="small" text-anchor="end">{percent}</text>',
         ])
         offset += width
-    elements.append('<rect x="22" y="75" width="376" height="4" fill="white" opacity=".32" clip-path="url(#bar)"/>')
+    elements.append('<g clip-path="url(#bar)"><rect x="22" y="74" width="376" height="7" fill="url(#reflection)"/>'
+                    '<path d="M25 86h370" fill="none" stroke="#193f54" opacity=".28"/></g>')
     elements.append('<g clip-path="url(#bar)"><rect class="bar-cover" x="22" y="74" width="376" height="13" fill="#d7edf3"/></g>')
     return card("Linguagens mais usadas", "Por bytes nos repositórios próprios, exceto forks", elements)
 
