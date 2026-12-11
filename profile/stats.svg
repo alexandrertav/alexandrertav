@@ -9,7 +9,7 @@
 <text x="22" y="62" class="small">Histórico público e privado</text>
 <path transform="translate(22 74)" d="M1 8h4m6 0h4 M11 8a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none" stroke="#137995" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="48" y="87">Commits indexados</text>
-<text x="228" y="87" class="value" text-anchor="end">1.776</text>
+<text x="228" y="87" class="value" text-anchor="end">1.778</text>
 <path transform="translate(22 104)" d="M4 4v8m5-8h1a3 3 0 0 1 3 3v5m-2-10L9 4l2 2 M4 12a1.4 1.4 0 1 0 .1 0 M4 2a1.4 1.4 0 1 0 .1 0" fill="none" stroke="#137995" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="48" y="117">Pull requests</text>
 <text x="228" y="117" class="value" text-anchor="end">16</text>
