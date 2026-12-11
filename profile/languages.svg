@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="212" viewBox="0 0 410 212" role="img">
+<title>Linguagens mais usadas</title>
+<style>text{font-family:system-ui,sans-serif;fill:#eff6ed}.sub{font-size:12px;fill:#b5cfc4}.row{font-size:14px}</style>
+<rect width="410" height="212" rx="12" fill="#153c37"/>
+<text x="20" y="28" font-size="19" font-weight="bold">Linguagens mais usadas</text>
+<text x="20" y="48" class="sub">Por bytes nos repositórios próprios, exceto forks</text>
+<text class="row" x="20" y="74">TypeScript</text>
+<text class="row" x="388" y="74" text-anchor="end" font-weight="bold">36,3%</text>
+<text class="row" x="20" y="97">Python</text>
+<text class="row" x="388" y="97" text-anchor="end" font-weight="bold">32,3%</text>
+<text class="row" x="20" y="120">MDX</text>
+<text class="row" x="388" y="120" text-anchor="end" font-weight="bold">17,2%</text>
+<text class="row" x="20" y="143">JavaScript</text>
+<text class="row" x="388" y="143" text-anchor="end" font-weight="bold">9,5%</text>
+<text class="row" x="20" y="166">CSS</text>
+<text class="row" x="388" y="166" text-anchor="end" font-weight="bold">1,8%</text>
+<text class="row" x="20" y="189">Outras</text>
+<text class="row" x="388" y="189" text-anchor="end" font-weight="bold">3,0%</text>
+</svg>

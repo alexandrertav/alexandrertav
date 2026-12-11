@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="212" viewBox="0 0 410 212" role="img">
+<title>Estatísticas do GitHub</title>
+<style>text{font-family:system-ui,sans-serif;fill:#eff6ed}.sub{font-size:12px;fill:#b5cfc4}.row{font-size:14px}</style>
+<rect width="410" height="212" rx="12" fill="#153c37"/>
+<text x="20" y="28" font-size="19" font-weight="bold">Estatísticas do GitHub</text>
+<text x="20" y="48" class="sub">Histórico disponível · público e privado</text>
+<text class="row" x="20" y="74">Commits de autoria indexados</text>
+<text class="row" x="388" y="74" text-anchor="end" font-weight="bold">1770</text>
+<text class="row" x="20" y="97">Pull requests abertos</text>
+<text class="row" x="388" y="97" text-anchor="end" font-weight="bold">16</text>
+<text class="row" x="20" y="120">Issues abertas</text>
+<text class="row" x="388" y="120" text-anchor="end" font-weight="bold">414</text>
+<text class="row" x="20" y="143">Estrelas recebidas</text>
+<text class="row" x="388" y="143" text-anchor="end" font-weight="bold">0</text>
+<text class="row" x="20" y="166">Repositórios públicos</text>
+<text class="row" x="388" y="166" text-anchor="end" font-weight="bold">4</text>
+<text class="row" x="20" y="189">Repositórios privados</text>
+<text class="row" x="388" y="189" text-anchor="end" font-weight="bold">35</text>
+</svg>
