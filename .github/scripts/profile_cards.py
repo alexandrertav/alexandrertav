@@ -86,6 +86,15 @@ def contribution_totals():
     return commits["count"], viewer["pullRequests"]["totalCount"], viewer["issues"]["totalCount"]
 
 
+MOTION_STYLE = (
+    '@media (prefers-reduced-motion:no-preference){'
+    '.gleam{display:inline;animation:sweep 1s ease-in-out 1}'
+    '.bar-cover{display:inline;animation:reveal 1s ease-out 1;transform:translateX(376px)}}'
+    '@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(530px)}}'
+    '@keyframes reveal{from{transform:translateX(0)}to{transform:translateX(376px)}}'
+)
+
+
 def card(title, subtitle, elements):
     return "\n".join([
         '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">',
@@ -97,13 +106,20 @@ def card(title, subtitle, elements):
         '<linearGradient id="chrome" x2="0" y2="1" gradientUnits="objectBoundingBox">'
         '<stop stop-color="#83d7ef"/><stop offset=".48" stop-color="#2585a8"/>'
         '<stop offset=".50" stop-color="#096488"/><stop offset="1" stop-color="#197c9c"/></linearGradient>'
+        '<linearGradient id="gleam" x1="0%" y1="10%" x2="100%" y2="0%">'
+        '<stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".32"/>'
+        '<stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>'
+        '<clipPath id="header"><rect x="5" y="5" width="410" height="37" rx="8"/></clipPath>'
         '</defs>'
         '<style>text{font-family:Segoe UI,Tahoma,Arial,sans-serif;fill:#123e50;font-size:14px}'
         '.title{font-size:20px;font-weight:700;fill:#fff}.small{font-size:12px;fill:#28586a}'
-        '.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>',
+        '.value{font-weight:700}.total{font-size:25px;font-weight:700}'
+        '.gleam,.bar-cover{display:none}'
+        f'{MOTION_STYLE}</style>',
         '<rect x="1" y="1" width="418" height="202" rx="13" fill="url(#glass)" stroke="#5199ad" stroke-width="2"/>',
         '<rect x="4" y="4" width="412" height="196" rx="10" fill="none" stroke="#fff"/>',
         '<rect x="5" y="5" width="410" height="37" rx="8" fill="url(#chrome)"/>',
+        '<g clip-path="url(#header)"><path class="gleam" d="M-110 42l20-37h85l-20 37z" fill="url(#gleam)"/></g>',
         '<path d="M15 7h390" fill="none" stroke="#fff" opacity=".75"/>',
         f'<text x="22" y="32" class="title">{escape(title)}</text>',
         f'<text x="22" y="62" class="small">{escape(subtitle)}</text>',
@@ -171,6 +187,7 @@ def languages_card(sizes, colors):
         ])
         offset += width
     elements.append('<rect x="22" y="75" width="376" height="4" fill="white" opacity=".32" clip-path="url(#bar)"/>')
+    elements.append('<g clip-path="url(#bar)"><rect class="bar-cover" x="22" y="74" width="376" height="13" fill="#d7edf3"/></g>')
     return card("Linguagens mais usadas", "Por bytes nos repositórios próprios, exceto forks", elements)
 
 
@@ -180,8 +197,9 @@ def main():
     stats = stats_card(repos, commits, pulls, issues)
     languages = languages_card(sizes, colors)
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    for filename, content in [("stats.svg", stats), ("languages.svg", languages)]:
-        (OUTPUT / filename).write_text(content, encoding="utf-8")
+    for name, content in [("stats", stats), ("languages", languages)]:
+        (OUTPUT / f"{name}-animated.svg").write_text(content, encoding="utf-8")
+        (OUTPUT / f"{name}.svg").write_text(content.replace(MOTION_STYLE, ""), encoding="utf-8")
     print(f"Generated both cards. Language coverage: {repos['repos']} repositories.")
 
 

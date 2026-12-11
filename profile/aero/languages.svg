@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">
 <title>Linguagens mais usadas</title><desc>Por bytes nos repositórios próprios, exceto forks</desc>
-<defs><linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fbffff"/><stop offset=".55" stop-color="#e5f8ff"/><stop offset="1" stop-color="#c2e9ee"/></linearGradient><linearGradient id="chrome" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83d7ef"/><stop offset=".48" stop-color="#2585a8"/><stop offset=".50" stop-color="#096488"/><stop offset="1" stop-color="#197c9c"/></linearGradient></defs><style>text{font-family:Segoe UI,Tahoma,Arial,sans-serif;fill:#123e50;font-size:14px}.title{font-size:20px;font-weight:700;fill:#fff}.small{font-size:12px;fill:#28586a}.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>
+<defs><linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fbffff"/><stop offset=".55" stop-color="#e5f8ff"/><stop offset="1" stop-color="#c2e9ee"/></linearGradient><linearGradient id="chrome" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83d7ef"/><stop offset=".48" stop-color="#2585a8"/><stop offset=".50" stop-color="#096488"/><stop offset="1" stop-color="#197c9c"/></linearGradient><linearGradient id="gleam" x1="0%" y1="10%" x2="100%" y2="0%"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".32"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><clipPath id="header"><rect x="5" y="5" width="410" height="37" rx="8"/></clipPath></defs><style>text{font-family:Segoe UI,Tahoma,Arial,sans-serif;fill:#123e50;font-size:14px}.title{font-size:20px;font-weight:700;fill:#fff}.small{font-size:12px;fill:#28586a}.value{font-weight:700}.total{font-size:25px;font-weight:700}.gleam,.bar-cover{display:none}</style>
 <rect x="1" y="1" width="418" height="202" rx="13" fill="url(#glass)" stroke="#5199ad" stroke-width="2"/>
 <rect x="4" y="4" width="412" height="196" rx="10" fill="none" stroke="#fff"/>
 <rect x="5" y="5" width="410" height="37" rx="8" fill="url(#chrome)"/>
+<g clip-path="url(#header)"><path class="gleam" d="M-110 42l20-37h85l-20 37z" fill="url(#gleam)"/></g>
 <path d="M15 7h390" fill="none" stroke="#fff" opacity=".75"/>
 <text x="22" y="32" class="title">Linguagens mais usadas</text>
 <text x="22" y="62" class="small">Por bytes nos repositórios próprios, exceto forks</text>
@@ -33,4 +34,5 @@
 <text x="235" y="177"><title>Outras</title>Outras</text>
 <text x="395" y="177" class="small" text-anchor="end">3,0%</text>
 <rect x="22" y="75" width="376" height="4" fill="white" opacity=".32" clip-path="url(#bar)"/>
+<g clip-path="url(#bar)"><rect class="bar-cover" x="22" y="74" width="376" height="13" fill="#d7edf3"/></g>
 </svg>
