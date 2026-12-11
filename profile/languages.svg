@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">
 <title>Linguagens mais usadas</title><desc>Por bytes nos repositórios próprios, exceto forks</desc>
-<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#f1f5fa;font-size:14px}.title{font-size:21px;font-weight:700;fill:#69dfad}.small{font-size:12px;fill:#c6d3df}.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>
-<rect width="420" height="204" rx="10" fill="#273849"/>
-<text x="22" y="34" class="title">Linguagens mais usadas</text>
-<text x="22" y="55" class="small">Por bytes nos repositórios próprios, exceto forks</text>
+<defs><linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fbffff"/><stop offset=".55" stop-color="#e5f8ff"/><stop offset="1" stop-color="#c2e9ee"/></linearGradient><linearGradient id="chrome" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83d7ef"/><stop offset=".48" stop-color="#2585a8"/><stop offset=".50" stop-color="#096488"/><stop offset="1" stop-color="#197c9c"/></linearGradient></defs><style>text{font-family:Segoe UI,Tahoma,Arial,sans-serif;fill:#123e50;font-size:14px}.title{font-size:20px;font-weight:700;fill:#fff}.small{font-size:12px;fill:#28586a}.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>
+<rect x="1" y="1" width="418" height="202" rx="13" fill="url(#glass)" stroke="#5199ad" stroke-width="2"/>
+<rect x="4" y="4" width="412" height="196" rx="10" fill="none" stroke="#fff"/>
+<rect x="5" y="5" width="410" height="37" rx="8" fill="url(#chrome)"/>
+<path d="M15 7h390" fill="none" stroke="#fff" opacity=".75"/>
+<text x="22" y="32" class="title">Linguagens mais usadas</text>
+<text x="22" y="62" class="small">Por bytes nos repositórios próprios, exceto forks</text>
 <defs><clipPath id="bar"><rect x="22" y="74" width="376" height="13" rx="6.5"/></clipPath></defs>
 <rect x="22.000" y="74" width="136.510" height="13" fill="#3178c6" clip-path="url(#bar)"/>
 <circle cx="27" cy="112" r="5" fill="#3178c6"/>
@@ -29,4 +32,5 @@
 <circle cx="222" cy="172" r="5" fill="#98a6b5"/>
 <text x="235" y="177"><title>Outras</title>Outras</text>
 <text x="395" y="177" class="small" text-anchor="end">3,0%</text>
+<rect x="22" y="75" width="376" height="4" fill="white" opacity=".32" clip-path="url(#bar)"/>
 </svg>

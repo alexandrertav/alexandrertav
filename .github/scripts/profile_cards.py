@@ -90,12 +90,23 @@ def card(title, subtitle, elements):
     return "\n".join([
         '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">',
         f'<title>{escape(title)}</title><desc>{escape(subtitle)}</desc>',
-        '<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#f1f5fa;font-size:14px}'
-        '.title{font-size:21px;font-weight:700;fill:#69dfad}.small{font-size:12px;fill:#c6d3df}'
+        '<defs>'
+        '<linearGradient id="glass" x2="0" y2="1" gradientUnits="objectBoundingBox">'
+        '<stop stop-color="#fbffff"/><stop offset=".55" stop-color="#e5f8ff"/>'
+        '<stop offset="1" stop-color="#c2e9ee"/></linearGradient>'
+        '<linearGradient id="chrome" x2="0" y2="1" gradientUnits="objectBoundingBox">'
+        '<stop stop-color="#83d7ef"/><stop offset=".48" stop-color="#2585a8"/>'
+        '<stop offset=".50" stop-color="#096488"/><stop offset="1" stop-color="#197c9c"/></linearGradient>'
+        '</defs>'
+        '<style>text{font-family:Segoe UI,Tahoma,Arial,sans-serif;fill:#123e50;font-size:14px}'
+        '.title{font-size:20px;font-weight:700;fill:#fff}.small{font-size:12px;fill:#28586a}'
         '.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>',
-        '<rect width="420" height="204" rx="10" fill="#273849"/>',
-        f'<text x="22" y="34" class="title">{escape(title)}</text>',
-        f'<text x="22" y="55" class="small">{escape(subtitle)}</text>',
+        '<rect x="1" y="1" width="418" height="202" rx="13" fill="url(#glass)" stroke="#5199ad" stroke-width="2"/>',
+        '<rect x="4" y="4" width="412" height="196" rx="10" fill="none" stroke="#fff"/>',
+        '<rect x="5" y="5" width="410" height="37" rx="8" fill="url(#chrome)"/>',
+        '<path d="M15 7h390" fill="none" stroke="#fff" opacity=".75"/>',
+        f'<text x="22" y="32" class="title">{escape(title)}</text>',
+        f'<text x="22" y="62" class="small">{escape(subtitle)}</text>',
         *elements, '</svg>', '',
     ])
 
@@ -111,7 +122,7 @@ def stats_card(repos, commits, pulls, issues):
     for index, (label, value, path) in enumerate(rows):
         y = 87 + 30 * index
         elements.extend([
-            f'<path transform="translate(22 {y - 13})" d="{path}" fill="none" stroke="#69dfad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+            f'<path transform="translate(22 {y - 13})" d="{path}" fill="none" stroke="#137995" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
             f'<text x="48" y="{y}">{label}</text>',
             f'<text x="228" y="{y}" class="value" text-anchor="end">{value:,}</text>'.replace(",", "."),
         ])
@@ -120,12 +131,14 @@ def stats_card(repos, commits, pulls, issues):
     circumference = 35 * tau
     private_arc = circumference * repos["private"] / total
     elements.extend([
-        '<circle cx="331" cy="109" r="35" fill="none" stroke="#94bdf3" stroke-width="6"/>',
-        f'<circle cx="331" cy="109" r="35" fill="none" stroke="#60dba6" stroke-width="6" stroke-dasharray="{private_arc:.4f} {circumference:.4f}" transform="rotate(-90 331 109)"/>',
+        '<circle cx="331" cy="109" r="39" fill="#e9faff" stroke="#82bcc9"/>',
+        '<circle cx="331" cy="109" r="35" fill="none" stroke="#2586bd" stroke-width="6"/>',
+        f'<circle cx="331" cy="109" r="35" fill="none" stroke="#629e22" stroke-width="6" stroke-dasharray="{private_arc:.4f} {circumference:.4f}" transform="rotate(-90 331 109)"/>',
+        '<ellipse cx="331" cy="94" rx="24" ry="9" fill="#fff" opacity=".72"/>',
         f'<text x="331" y="111" text-anchor="middle" class="total">{total}</text>',
         '<text x="331" y="127" text-anchor="middle" class="small">repos</text>',
-        f'<circle cx="296" cy="162" r="4" fill="#60dba6"/><text x="307" y="166" class="small">{repos["private"]} privados</text>',
-        f'<circle cx="296" cy="180" r="4" fill="#94bdf3"/><text x="307" y="184" class="small">{public} públicos</text>',
+        f'<circle cx="296" cy="162" r="4" fill="#629e22"/><text x="307" y="166" class="small">{repos["private"]} privados</text>',
+        f'<circle cx="296" cy="180" r="4" fill="#2586bd"/><text x="307" y="184" class="small">{public} públicos</text>',
     ])
     return card("Estatísticas do GitHub", "Histórico público e privado", elements)
 
@@ -157,6 +170,7 @@ def languages_card(sizes, colors):
             f'<text x="{x + 178}" y="{y}" class="small" text-anchor="end">{percent}</text>',
         ])
         offset += width
+    elements.append('<rect x="22" y="75" width="376" height="4" fill="white" opacity=".32" clip-path="url(#bar)"/>')
     return card("Linguagens mais usadas", "Por bytes nos repositórios próprios, exceto forks", elements)
 
 
