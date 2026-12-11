@@ -2,9 +2,7 @@
 
 <a href="https://www.linkedin.com/in/alexandrertavares"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre R. Tavares"></a>
 
-**Engenheiro de Software | Python, Django, React, Node.js e Next.js**
-
-Sou Alexandre R. Tavares. Desenvolvo software para pesquisa em **Ciência da Computação**, com foco em sistemas de informação geográfica (GIS). Uso Python e Django para analisar dados espaciais e publicar mapas interativos. Tenho interesse em ciência de dados, inteligência artificial e práticas de **ciência aberta** que permitam a outros pesquisadores reproduzir as análises.
+Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científica.
 
 `🗺️ Geoprocessamento` · `📊 Ciência de dados` · `🤖 Automação e IA`
 
