@@ -1,19 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="212" viewBox="0 0 410 212" role="img">
-<title>Linguagens mais usadas</title>
-<style>text{font-family:system-ui,sans-serif;fill:#eff6ed}.sub{font-size:12px;fill:#b5cfc4}.row{font-size:14px}</style>
-<rect width="410" height="212" rx="12" fill="#153c37"/>
-<text x="20" y="28" font-size="19" font-weight="bold">Linguagens mais usadas</text>
-<text x="20" y="48" class="sub">Por bytes nos repositórios próprios, exceto forks</text>
-<text class="row" x="20" y="74">TypeScript</text>
-<text class="row" x="388" y="74" text-anchor="end" font-weight="bold">36,3%</text>
-<text class="row" x="20" y="97">Python</text>
-<text class="row" x="388" y="97" text-anchor="end" font-weight="bold">32,3%</text>
-<text class="row" x="20" y="120">MDX</text>
-<text class="row" x="388" y="120" text-anchor="end" font-weight="bold">17,2%</text>
-<text class="row" x="20" y="143">JavaScript</text>
-<text class="row" x="388" y="143" text-anchor="end" font-weight="bold">9,5%</text>
-<text class="row" x="20" y="166">CSS</text>
-<text class="row" x="388" y="166" text-anchor="end" font-weight="bold">1,8%</text>
-<text class="row" x="20" y="189">Outras</text>
-<text class="row" x="388" y="189" text-anchor="end" font-weight="bold">3,0%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">
+<title>Linguagens mais usadas</title><desc>Por bytes nos repositórios próprios, exceto forks</desc>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#f1f5fa;font-size:14px}.title{font-size:21px;font-weight:700;fill:#69dfad}.small{font-size:12px;fill:#c6d3df}.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>
+<rect width="420" height="204" rx="10" fill="#273849"/>
+<text x="22" y="34" class="title">Linguagens mais usadas</text>
+<text x="22" y="55" class="small">Por bytes nos repositórios próprios, exceto forks</text>
+<defs><clipPath id="bar"><rect x="22" y="74" width="376" height="13" rx="6.5"/></clipPath></defs>
+<rect x="22.000" y="74" width="136.510" height="13" fill="#3178c6" clip-path="url(#bar)"/>
+<circle cx="27" cy="112" r="5" fill="#3178c6"/>
+<text x="40" y="117"><title>TypeScript</title>TypeScript</text>
+<text x="200" y="117" class="small" text-anchor="end">36,3%</text>
+<rect x="158.510" y="74" width="121.306" height="13" fill="#3572A5" clip-path="url(#bar)"/>
+<circle cx="222" cy="112" r="5" fill="#3572A5"/>
+<text x="235" y="117"><title>Python</title>Python</text>
+<text x="395" y="117" class="small" text-anchor="end">32,3%</text>
+<rect x="279.816" y="74" width="64.509" height="13" fill="#fcb32c" clip-path="url(#bar)"/>
+<circle cx="27" cy="142" r="5" fill="#fcb32c"/>
+<text x="40" y="147"><title>MDX</title>MDX</text>
+<text x="200" y="147" class="small" text-anchor="end">17,2%</text>
+<rect x="344.325" y="74" width="35.640" height="13" fill="#f1e05a" clip-path="url(#bar)"/>
+<circle cx="222" cy="142" r="5" fill="#f1e05a"/>
+<text x="235" y="147"><title>JavaScript</title>JavaScript</text>
+<text x="395" y="147" class="small" text-anchor="end">9,5%</text>
+<rect x="379.965" y="74" width="6.703" height="13" fill="#663399" clip-path="url(#bar)"/>
+<circle cx="27" cy="172" r="5" fill="#663399"/>
+<text x="40" y="177"><title>CSS</title>CSS</text>
+<text x="200" y="177" class="small" text-anchor="end">1,8%</text>
+<rect x="386.668" y="74" width="11.332" height="13" fill="#98a6b5" clip-path="url(#bar)"/>
+<circle cx="222" cy="172" r="5" fill="#98a6b5"/>
+<text x="235" y="177"><title>Outras</title>Outras</text>
+<text x="395" y="177" class="small" text-anchor="end">3,0%</text>
 </svg>

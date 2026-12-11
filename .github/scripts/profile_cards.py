@@ -3,6 +3,7 @@
 from collections import Counter
 from html import escape
 import json
+from math import tau
 from pathlib import Path
 import subprocess
 
@@ -10,7 +11,7 @@ import subprocess
 OWNER = "alexandrertav"
 OUTPUT = Path(__file__).resolve().parents[2] / "profile"
 PAGE = "pageInfo { hasNextPage endCursor }"
-LANGUAGES = "edges { size node { name } } " + PAGE
+LANGUAGES = "edges { size node { name color } } " + PAGE
 
 
 def query(document, **variables):
@@ -27,6 +28,7 @@ def query(document, **variables):
 
 def repository_totals():
     totals, sizes = Counter(), Counter()
+    colors = {}
     cursor = None
     while True:
         document = """
@@ -51,7 +53,9 @@ def repository_totals():
             languages = repo["languages"]
             while True:
                 for entry in languages["edges"]:
-                    sizes[entry["node"]["name"]] += entry["size"]
+                    name = entry["node"]["name"]
+                    sizes[name] += entry["size"]
+                    colors[name] = entry["node"]["color"] or "#98a6b5"
                 if not languages["pageInfo"]["hasNextPage"]:
                     break
                 more = """
@@ -65,7 +69,7 @@ def repository_totals():
         cursor = repos["pageInfo"]["endCursor"]
     if not totals["private"]:
         raise RuntimeError("Private repositories are inaccessible. Check PROFILE_STATS_TOKEN.")
-    return totals, sizes
+    return totals, sizes, colors
 
 
 def contribution_totals():
@@ -82,41 +86,85 @@ def contribution_totals():
     return commits["count"], viewer["pullRequests"]["totalCount"], viewer["issues"]["totalCount"]
 
 
-def card(title, subtitle, rows):
-    height = 74 + 23 * len(rows)
-    parts = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="410" height="{height}" viewBox="0 0 410 {height}" role="img">',
-        f'<title>{escape(title)}</title>',
-        '<style>text{font-family:system-ui,sans-serif;fill:#eff6ed}.sub{font-size:12px;fill:#b5cfc4}.row{font-size:14px}</style>',
-        f'<rect width="410" height="{height}" rx="12" fill="#153c37"/>',
-        f'<text x="20" y="28" font-size="19" font-weight="bold">{escape(title)}</text>',
-        f'<text x="20" y="48" class="sub">{escape(subtitle)}</text>',
-    ]
-    for index, (label, value) in enumerate(rows):
-        y = 74 + 23 * index
-        parts.append(f'<text class="row" x="20" y="{y}">{escape(label)}</text>')
-        parts.append(f'<text class="row" x="388" y="{y}" text-anchor="end" font-weight="bold">{escape(str(value))}</text>')
-    return "\n".join([*parts, "</svg>", ""])
-
-
-def main():
-    repos, sizes = repository_totals()
-    commits, pulls, issues = contribution_totals()
-    stats = card("Estatísticas do GitHub", "Histórico disponível · público e privado", [
-        ("Commits de autoria indexados", commits),
-        ("Pull requests abertos", pulls),
-        ("Issues abertas", issues),
-        ("Estrelas recebidas", repos["stars"]),
-        ("Repositórios públicos", repos["repos"] - repos["private"]),
-        ("Repositórios privados", repos["private"]),
+def card(title, subtitle, elements):
+    return "\n".join([
+        '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="204" viewBox="0 0 420 204" role="img">',
+        f'<title>{escape(title)}</title><desc>{escape(subtitle)}</desc>',
+        '<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#f1f5fa;font-size:14px}'
+        '.title{font-size:21px;font-weight:700;fill:#69dfad}.small{font-size:12px;fill:#c6d3df}'
+        '.value{font-weight:700}.total{font-size:25px;font-weight:700}</style>',
+        '<rect width="420" height="204" rx="10" fill="#273849"/>',
+        f'<text x="22" y="34" class="title">{escape(title)}</text>',
+        f'<text x="22" y="55" class="small">{escape(subtitle)}</text>',
+        *elements, '</svg>', '',
     ])
+
+
+def stats_card(repos, commits, pulls, issues):
+    rows = [
+        ("Commits indexados", commits, "M1 8h4m6 0h4 M11 8a3 3 0 1 1-6 0 3 3 0 1 1 6 0"),
+        ("Pull requests", pulls, "M4 4v8m5-8h1a3 3 0 0 1 3 3v5m-2-10L9 4l2 2 M4 12a1.4 1.4 0 1 0 .1 0 M4 2a1.4 1.4 0 1 0 .1 0"),
+        ("Issues abertas", issues, "M15 8A7 7 0 1 1 1 8a7 7 0 1 1 14 0 M8 5v3m0 3v.1"),
+        ("Estrelas recebidas", repos["stars"], "m8 1 2.1 4.4 4.9.7-3.5 3.5.8 4.9L8 12.2l-4.3 2.3.8-4.9L1 6.1l4.9-.7Z"),
+    ]
+    elements = []
+    for index, (label, value, path) in enumerate(rows):
+        y = 87 + 30 * index
+        elements.extend([
+            f'<path transform="translate(22 {y - 13})" d="{path}" fill="none" stroke="#69dfad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>',
+            f'<text x="48" y="{y}">{label}</text>',
+            f'<text x="228" y="{y}" class="value" text-anchor="end">{value:,}</text>'.replace(",", "."),
+        ])
+    total = repos["repos"]
+    public = total - repos["private"]
+    circumference = 35 * tau
+    private_arc = circumference * repos["private"] / total
+    elements.extend([
+        '<circle cx="331" cy="109" r="35" fill="none" stroke="#94bdf3" stroke-width="6"/>',
+        f'<circle cx="331" cy="109" r="35" fill="none" stroke="#60dba6" stroke-width="6" stroke-dasharray="{private_arc:.4f} {circumference:.4f}" transform="rotate(-90 331 109)"/>',
+        f'<text x="331" y="111" text-anchor="middle" class="total">{total}</text>',
+        '<text x="331" y="127" text-anchor="middle" class="small">repos</text>',
+        f'<circle cx="296" cy="162" r="4" fill="#60dba6"/><text x="307" y="166" class="small">{repos["private"]} privados</text>',
+        f'<circle cx="296" cy="180" r="4" fill="#94bdf3"/><text x="307" y="184" class="small">{public} públicos</text>',
+    ])
+    return card("Estatísticas do GitHub", "Histórico público e privado", elements)
+
+
+def languages_card(sizes, colors):
     ranked = sorted(sizes.items(), key=lambda item: (-item[1], item[0]))
     visible = ranked[:5]
     if len(ranked) > 5:
         visible.append(("Outras", sum(size for _, size in ranked[5:])))
     total = sum(sizes.values())
-    percentages = [(name, f"{size / total:.1%}".replace(".", ",")) for name, size in visible]
-    languages = card("Linguagens mais usadas", "Por bytes nos repositórios próprios, exceto forks", percentages)
+    if not total:
+        return card("Linguagens mais usadas", "Repositórios próprios, exceto forks", [
+            '<text x="22" y="106">Nenhum byte de linguagem identificado.</text>'
+        ])
+    elements = ['<defs><clipPath id="bar"><rect x="22" y="74" width="376" height="13" rx="6.5"/></clipPath></defs>']
+    offset = 22
+    for index, (name, size) in enumerate(visible):
+        share = size / total
+        width = 376 * share
+        color = colors.get(name, "#98a6b5")
+        x = 22 + 195 * (index % 2)
+        y = 117 + 30 * (index // 2)
+        percent = f"{share:.1%}".replace(".", ",")
+        label = escape(name if len(name) <= 15 else name[:14] + "…")
+        elements.extend([
+            f'<rect x="{offset:.3f}" y="74" width="{width:.3f}" height="13" fill="{color}" clip-path="url(#bar)"/>',
+            f'<circle cx="{x + 5}" cy="{y - 5}" r="5" fill="{color}"/>',
+            f'<text x="{x + 18}" y="{y}"><title>{escape(name)}</title>{label}</text>',
+            f'<text x="{x + 178}" y="{y}" class="small" text-anchor="end">{percent}</text>',
+        ])
+        offset += width
+    return card("Linguagens mais usadas", "Por bytes nos repositórios próprios, exceto forks", elements)
+
+
+def main():
+    repos, sizes, colors = repository_totals()
+    commits, pulls, issues = contribution_totals()
+    stats = stats_card(repos, commits, pulls, issues)
+    languages = languages_card(sizes, colors)
     OUTPUT.mkdir(exist_ok=True)
     for filename, content in [("stats.svg", stats), ("languages.svg", languages)]:
         (OUTPUT / filename).write_text(content, encoding="utf-8")
