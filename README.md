@@ -14,40 +14,40 @@ Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científ
 
 **Frontend**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0879a5?style=plastic&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-0879a5?style=plastic&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-0879a5?style=plastic&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-0879a5?style=plastic&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=plastic&logo=react&logoColor=20232A)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=plastic&logo=angular&logoColor=white)
 
 **Backend & data**
 
-![Python](https://img.shields.io/badge/Python-236d44?style=plastic&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-236d44?style=plastic&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-236d44?style=plastic&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-236d44?style=plastic&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-236d44?style=plastic&logo=mongodb&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD343)
+![Django](https://img.shields.io/badge/Django-092E20?style=plastic&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=plastic&logo=nodedotjs&logoColor=172A19)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=plastic&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=plastic&logo=mongodb&logoColor=001E2B)
 
 **IA**
 
-![Ollama](https://img.shields.io/badge/Ollama-495cb0?style=plastic&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-495cb0?style=plastic&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=plastic&logo=ollama&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-7FC8FF?style=plastic&logo=langchain&logoColor=101820)
 
 **Testing**
 
-![pytest](https://img.shields.io/badge/pytest-277866?style=plastic&logo=pytest&logoColor=white)
-![pytest-django](https://img.shields.io/badge/pytest--django-277866?style=plastic&logo=pytest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-277866?style=plastic&logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-277866?style=plastic)
-![ESLint](https://img.shields.io/badge/ESLint-277866?style=plastic&logo=eslint&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-277866?style=plastic&logo=ruff&logoColor=D7FF64)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=plastic&logo=pytest&logoColor=102C43)
+![pytest-django](https://img.shields.io/badge/pytest--django-0A9EDC?style=plastic&logo=pytest&logoColor=092E20)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=plastic&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=plastic)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=plastic&logo=eslint&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=plastic&logo=ruff&logoColor=261C3F)
 
 **GIS**
 
-![GeoDjango](https://img.shields.io/badge/GeoDjango-49771a?style=plastic&logo=django&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-49771a?style=plastic&logo=postgresql&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-49771a?style=plastic&logo=qgis&logoColor=white)
-![MapLibre](https://img.shields.io/badge/MapLibre-49771a?style=plastic&logo=maplibre&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-49771a?style=plastic&logo=leaflet&logoColor=white)
+![GeoDjango](https://img.shields.io/badge/GeoDjango-092E20?style=plastic&logo=django&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-6796B6?style=plastic&logo=postgresql&logoColor=182D3B)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=plastic&logo=qgis&logoColor=white)
+![MapLibre](https://img.shields.io/badge/MapLibre-285DAA?style=plastic&logo=maplibre&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=plastic&logo=leaflet&logoColor=white)
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/apps/kchart.png" width="32" height="32" align="absmiddle" alt=""> Estatísticas e linguagens
 
