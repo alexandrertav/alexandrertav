@@ -52,8 +52,8 @@ Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científ
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/apps/kchart.png" width="32" height="32" align="absmiddle" alt=""> Estatísticas e linguagens
 
 <p>
-  <img width="49%" align="middle" src="profile/stats.svg?v=aero" alt="Contribuições de Alexandre no GitHub em todos os anos disponíveis">
-  <img width="49%" align="middle" src="profile/languages.svg?v=aero" alt="Distribuição das linguagens por bytes nos repositórios públicos e privados de Alexandre, exceto forks">
+  <img width="49%" align="middle" src="profile/aero/stats.svg" alt="Contribuições de Alexandre no GitHub em todos os anos disponíveis">
+  <img width="49%" align="middle" src="profile/aero/languages.svg" alt="Distribuição das linguagens por bytes nos repositórios públicos e privados de Alexandre, exceto forks">
 </p>
 
 <!-- Ícones dos títulos: Oxygen Icon Theme, KDE. Fonte e licença: https://github.com/KDE/oxygen-icons/blob/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/COPYING -->

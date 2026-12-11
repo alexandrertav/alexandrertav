@@ -30,7 +30,7 @@ jobs:
           python3 .github/scripts/profile_cards.py
       - name: Publicar cartões atualizados
         run: |
-          git add -- profile/stats.svg profile/languages.svg
+          git add -- profile/aero/stats.svg profile/aero/languages.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -9,7 +9,7 @@ import subprocess
 
 
 OWNER = "alexandrertav"
-OUTPUT = Path(__file__).resolve().parents[2] / "profile"
+OUTPUT = Path(__file__).resolve().parents[2] / "profile" / "aero"
 PAGE = "pageInfo { hasNextPage endCursor }"
 LANGUAGES = "edges { size node { name color } } " + PAGE
 
@@ -179,7 +179,7 @@ def main():
     commits, pulls, issues = contribution_totals()
     stats = stats_card(repos, commits, pulls, issues)
     languages = languages_card(sizes, colors)
-    OUTPUT.mkdir(exist_ok=True)
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     for filename, content in [("stats.svg", stats), ("languages.svg", languages)]:
         (OUTPUT / filename).write_text(content, encoding="utf-8")
     print(f"Generated both cards. Language coverage: {repos['repos']} repositories.")
