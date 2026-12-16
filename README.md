@@ -27,7 +27,7 @@ Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científ
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=plastic&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=plastic&logo=mongodb&logoColor=001E2B)
 
-**IA**
+**AI**
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=plastic&logo=ollama&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-7FC8FF?style=plastic&logo=langchain&logoColor=101820)
@@ -38,15 +38,13 @@ Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científ
 ![pytest-django](https://img.shields.io/badge/pytest--django-0A9EDC?style=plastic&logo=pytest&logoColor=092E20)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=plastic&logo=jest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=plastic)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=plastic&logo=eslint&logoColor=white)
-![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=plastic&logo=ruff&logoColor=261C3F)
+
 
 **GIS**
 
 ![GeoDjango](https://img.shields.io/badge/GeoDjango-092E20?style=plastic&logo=django&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-6796B6?style=plastic&logo=postgresql&logoColor=182D3B)
 ![QGIS](https://img.shields.io/badge/QGIS-589632?style=plastic&logo=qgis&logoColor=white)
-![MapLibre](https://img.shields.io/badge/MapLibre-285DAA?style=plastic&logo=maplibre&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=plastic&logo=leaflet&logoColor=white)
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/apps/kchart.png" width="32" height="32" align="absmiddle" alt=""> Estatísticas e linguagens
