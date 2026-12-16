@@ -1,5 +1,3 @@
-# <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/categories/applications-internet.png" width="32" height="32" align="absmiddle" alt=""> Quem sou eu
-
 <a href="https://www.linkedin.com/in/alexandrertavares"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre R. Tavares"></a>
 
 **Full-stack developer | Python, Django, React, Node.js e Next.js**
@@ -12,20 +10,13 @@ Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científ
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/categories/applications-development.png" width="32" height="32" align="absmiddle" alt=""> Tecnologias e ferramentas
 
-**Frontend**
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD343)
+![Django](https://img.shields.io/badge/Django-092E20?style=plastic&logo=django&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=plastic&logo=react&logoColor=20232A)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=plastic&logo=angular&logoColor=white)
-
-**Backend & data**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD343)
-![Django](https://img.shields.io/badge/Django-092E20?style=plastic&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=plastic&logo=nodedotjs&logoColor=172A19)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=plastic&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=plastic&logo=mongodb&logoColor=001E2B)
 
 **AI**
 
