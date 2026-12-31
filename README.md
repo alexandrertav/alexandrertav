@@ -2,13 +2,13 @@
 
 <a href="https://www.linkedin.com/in/alexandrertavares/"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre Rodrigues Tavares"></a>
 
-**Analista de Dados | Geoprocessamento e desenvolvimento de software**
+**Analista de Dados | Ciência de Dados**
 
-Tenho quatro anos de experiência em projetos e desenvolvimento tecnológico. Trabalho com Python e SQL para preparar, padronizar e analisar dados, avaliar sua qualidade e apresentar resultados em visualizações e mapas.
+Analista de Dados com 4 anos de experiência em projetos e desenvolvimento tecnológico, atuando na análise, processamento, padronização e gestão de dados. Experiência em metodologias e processos de Ciência de Dados, incluindo análise exploratória (EDA), visualização de dados, análise estatística, ingestão e transformação de dados, limpeza, padronização, avaliação da qualidade e modelagem de dados. Interesse em aplicar Ciência de Dados à investigação de problemas e ao desenvolvimento de soluções orientadas a dados.
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/categories/applications-development.png" width="32" height="32" align="absmiddle" alt=""> Tecnologias e ferramentas
 
-### Análise e engenharia de dados
+### Ciência de Dados
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD343)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=plastic)
@@ -17,15 +17,6 @@ Tenho quatro anos de experiência em projetos e desenvolvimento tecnológico. Tr
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=plastic&logo=jupyter&logoColor=white)
 
 Matplotlib, scikit-learn, Excel e CSV.
-
-### Geoprocessamento e mapas
-
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=plastic&logo=qgis&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-6796B6?style=plastic&logo=postgresql&logoColor=182D3B)
-![GeoDjango](https://img.shields.io/badge/GeoDjango-092E20?style=plastic&logo=django&logoColor=white)
-![MapLibre](https://img.shields.io/badge/MapLibre-285DAA?style=plastic&logo=maplibre&logoColor=white)
-
-GDAL/OGR, GEOS, PROJ, GeoPandas, Shapely, pyproj, Folium, GeoJSON e Shapefile.
 
 ### Desenvolvimento web
 
@@ -65,10 +56,14 @@ Chromium e desenvolvimento orientado a testes (TDD).
 
 ESP32, sensores EZO da Atlas Scientific, UART e LoRa.
 
-## Formação
+### Geoprocessamento e mapas
 
-- **Tecnologia em Sistemas para Internet**, IFRS – Campus Porto Alegre. Em andamento, com conclusão prevista para o primeiro semestre de 2027.
-- **Técnico em Meio Ambiente**, IFRS – Campus Porto Alegre. Concluído.
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=plastic&logo=qgis&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-6796B6?style=plastic&logo=postgresql&logoColor=182D3B)
+![GeoDjango](https://img.shields.io/badge/GeoDjango-092E20?style=plastic&logo=django&logoColor=white)
+![MapLibre](https://img.shields.io/badge/MapLibre-285DAA?style=plastic&logo=maplibre&logoColor=white)
+
+GDAL/OGR, GEOS, PROJ, GeoPandas, Shapely, pyproj, Folium, GeoJSON e Shapefile.
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/apps/kchart.png" width="32" height="32" align="absmiddle" alt=""> Estatísticas e linguagens
 
