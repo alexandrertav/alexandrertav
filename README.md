@@ -1,4 +1,4 @@
-# Alexandre Rodrigues Tavares
+# <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/categories/applications-internet.png" width="32" height="32" align="absmiddle" alt=""> Quem sou eu
 
 <a href="https://www.linkedin.com/in/alexandrertavares/"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre Rodrigues Tavares"></a>
 
