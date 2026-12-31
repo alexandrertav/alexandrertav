@@ -1,42 +1,35 @@
-<a href="https://www.linkedin.com/in/alexandrertavares"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre R. Tavares"></a>
+# Alexandre Rodrigues Tavares
 
-**Full-stack developer | Python, Django, React, Node.js e Next.js**
+<a href="https://www.linkedin.com/in/alexandrertavares/"><img align="right" width="38" height="38" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn de Alexandre Rodrigues Tavares"></a>
 
-Olá! Sou o Alexandre. Desenvolvo software principalmente para pesquisa científica.
+**Analista de Dados | Geoprocessamento e desenvolvimento de software**
 
-![🗺️ Geoprocessamento](https://img.shields.io/static/v1?label=&message=%F0%9F%97%BA%EF%B8%8F%20Geoprocessamento&color=256e20&style=plastic)
-![📊 Ciência de dados](https://img.shields.io/static/v1?label=&message=%F0%9F%93%8A%20Ci%C3%AAncia%20de%20dados&color=066b96&style=plastic)
-![🤖 Automação e IA](https://img.shields.io/static/v1?label=&message=%F0%9F%A4%96%20Automa%C3%A7%C3%A3o%20e%20IA&color=405cb3&style=plastic)
+Tenho quatro anos de experiência em projetos e desenvolvimento tecnológico. Trabalho com Python e SQL para preparar, padronizar e analisar dados, avaliar sua qualidade e apresentar resultados em visualizações e mapas.
+
+## Experiência
+
+- **Pesquisa geoespacial na Antártica** — padronização e avaliação da qualidade de dados das bacias de drenagem da Baía do Almirantado. Na Ilha Rei George, integrei registros de campo e fotografias georreferenciadas e trabalhei com análise de terreno e mapas interativos.
+- **Análise de dados na FEPAM** — validação de dados laboratoriais e padronização de séries históricas de parâmetros físico-químicos da água.
+- **Desenvolvimento full stack na Venture Miner** — implementação e manutenção de funcionalidades SaaS, incluindo interfaces, APIs REST, banco de dados e integrações.
+
+## Projetos
+
+- **SisGEO** — plataforma WebSIG com edição cartográfica, processamento de dados vetoriais e matriciais e publicação de mapas na web. Usa Django, PostGIS, GDAL, Next.js e MapLibre.
+- **WAITS** — sistema de monitoramento da qualidade da água com ESP32, sensores de pH e temperatura, telemetria LoRa e ingestão de medições em Node.js e MySQL. [WAITS Explorer](https://github.com/alexandrertav/waits-project)
+- **Análises espaciais na Antártica** — notebooks sobre a cobertura do acervo fotográfico da Baía do Almirantado. [Repositório](https://github.com/alexandrertav/analises-espaciais-antartica)
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/categories/applications-development.png" width="32" height="32" align="absmiddle" alt=""> Tecnologias e ferramentas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=FFD343)
-![Django](https://img.shields.io/badge/Django-092E20?style=plastic&logo=django&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=plastic&logo=react&logoColor=20232A)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=plastic&logo=nodedotjs&logoColor=172A19)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=plastic&logo=postgresql&logoColor=white)
+| Área | Ferramentas |
+| --- | --- |
+| Análise e engenharia de dados | Python, SQL, pandas, NumPy, Matplotlib, scikit-learn, Jupyter, Excel |
+| Geoprocessamento e mapas | QGIS, PostGIS, GeoPandas, GDAL, Shapely, pyproj, GeoDjango, Folium, MapLibre |
+| Desenvolvimento web | Django, TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, MySQL, Docker |
 
-**AI**
+## Formação
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=plastic&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-7FC8FF?style=plastic&logo=langchain&logoColor=101820)
-
-**Testing**
-
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=plastic&logo=pytest&logoColor=102C43)
-![pytest-django](https://img.shields.io/badge/pytest--django-0A9EDC?style=plastic&logo=pytest&logoColor=092E20)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=plastic&logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=plastic)
-
-
-**GIS**
-
-![GeoDjango](https://img.shields.io/badge/GeoDjango-092E20?style=plastic&logo=django&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-6796B6?style=plastic&logo=postgresql&logoColor=182D3B)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=plastic&logo=qgis&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=plastic&logo=leaflet&logoColor=white)
+- **Tecnologia em Sistemas para Internet**, IFRS – Campus Porto Alegre. Em andamento, com conclusão prevista para o primeiro semestre de 2027.
+- **Técnico em Meio Ambiente**, IFRS – Campus Porto Alegre. Concluído.
 
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/apps/kchart.png" width="32" height="32" align="absmiddle" alt=""> Estatísticas e linguagens
 
