@@ -6,18 +6,6 @@
 
 Tenho quatro anos de experiência em projetos e desenvolvimento tecnológico. Trabalho com Python e SQL para preparar, padronizar e analisar dados, avaliar sua qualidade e apresentar resultados em visualizações e mapas.
 
-## Experiência
-
-- **Pesquisa geoespacial na Antártica** — padronização e avaliação da qualidade de dados das bacias de drenagem da Baía do Almirantado. Na Ilha Rei George, integrei registros de campo e fotografias georreferenciadas e trabalhei com análise de terreno e mapas interativos.
-- **Análise de dados na FEPAM** — validação de dados laboratoriais e padronização de séries históricas de parâmetros físico-químicos da água.
-- **Desenvolvimento full stack na Venture Miner** — implementação e manutenção de funcionalidades SaaS, incluindo interfaces, APIs REST, banco de dados e integrações.
-
-## Projetos
-
-- **SisGEO** — plataforma WebSIG com edição cartográfica, processamento de dados vetoriais e matriciais e publicação de mapas na web. Usa Django, PostGIS, GDAL, Next.js e MapLibre.
-- **WAITS** — sistema de monitoramento da qualidade da água com ESP32, sensores de pH e temperatura, telemetria LoRa e ingestão de medições em Node.js e MySQL. [WAITS Explorer](https://github.com/alexandrertav/waits-project)
-- **Análises espaciais na Antártica** — notebooks sobre a cobertura do acervo fotográfico da Baía do Almirantado. [Repositório](https://github.com/alexandrertav/analises-espaciais-antartica)
-
 ## <img src="https://raw.githubusercontent.com/KDE/oxygen-icons/5b9292cd646ea742cdea340cc0cfa5c07b4953f2/48x48/categories/applications-development.png" width="32" height="32" align="absmiddle" alt=""> Tecnologias e ferramentas
 
 | Área | Ferramentas |
